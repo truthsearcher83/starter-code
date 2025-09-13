@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Frontend Mentor | Meet landing page</title>
+  </head>
+  <body>
+    <!-- Site Header -->
+    <header class="header main-grid">
+      <div class="header__content">
+        <a href="#" class="header__logo-link"
+          ><img src="assets/logo.svg" alt="" class="header__logo"
+        /></a>
+      </div>
+    </header>
+
+    <main class="main">
+      <!-- Hero Section -->
+      <section class="hero main-grid">
+        <!-- Decorative floating images -->
+
+        <!-- Desktop -->
+        <div class="hero__image-wrapper-left">
+          <img
+            src="assets/desktop/image-hero-left.png"
+            alt=""
+            class="hero__image"
+          />
+        </div>
+        <div class="hero__image-wrapper-right">
+          <img
+            src="assets/desktop/image-hero-right.png"
+            alt=""
+            class="hero__image"
+          />
+        </div>
+        <!-- Mobile -->
+        <div class="hero__image-wrapper">
+          <img src="assets/tablet/image-hero.png" alt="" class="hero__image" />
+        </div>
+        <!-- Hero Content -->
+        <header class="hero__header">
+          <h1 class="hero__title">Group Chat for Everyone</h1>
+          <p class="hero__subtitle">
+            Meet makes it easy to connect with others face-to-face virtually and
+            collaborate across any device.
+          </p>
+        </header>
+        <div class="hero__buttons">
+          <a href="#" class="hero__button hero__button--primary"
+            >Download v1.3</a
+          >
+          <a href="#" class="hero__button hero__button--secondary"
+            >What is it?</a
+          >
+        </div>
+      </section>
+
+      <section class="section-meetings main-grid">
+        <!-- Step indicator -->
+        <div class="section-meetings__step">
+          <span class="section-meetings__step-number">01</span>
+        </div>
+
+        <!-- Image grid -->
+        <div class="section-meetings__images">
+          <div class="section-meetings__image-wrapper">
+            <img
+              class="section-meetings__image"
+              src="assets/desktop/image-man-texting.jpg"
+              alt="Video call example 1"
+            />
+          </div>
+          <div class="section-meetings__image-wrapper">
+            <img
+              class="section-meetings__image"
+              src="assets/desktop/image-men-in-meeting.jpg"
+              alt="Video call example 2"
+            />
+          </div>
+          <div class="section-meetings__image-wrapper">
+            <img
+              class="section-meetings__image"
+              src="assets/desktop/image-woman-in-videocall.jpg"
+              alt="Video call example 3"
+            />
+          </div>
+          <div class="section-meetings__image-wrapper">
+            <img
+              class="section-meetings__image"
+              src="assets/desktop/image-women-videochatting.jpg"
+              alt="Video call example 4"
+            />
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="section-meetings__content">
+          <span class="section-meetings__subtitle">Built for modern use</span>
+          <h2 class="section-meetings__title">
+            Smarter meetings, all in one place
+          </h2>
+          <p class="section-meetings__text">
+            Send messages, share files, show your screen, and record your
+            meetings — all in one workspace. Control who can join with
+            invite-only team access, data encryption, and data export.
+          </p>
+        </div>
+      </section>
+      <section class="download main-grid">
+        <div class="section-meetings__step">
+          <span class="section-meetings__step-number">02</span>
+        </div>
+        <div class="download__bg-img">
+          <h2 class="download__title">Experience more together</h2>
+          <p class="download__content">
+            Stay connected with reliable HD meetings and unlimited one-on-one
+            and group video sessions.
+          </p>
+          <button class="download__btn">Download v1.3</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
